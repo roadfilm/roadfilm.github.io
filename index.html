@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=JetBrains+Mono:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,7 +68,6 @@
   --accent-deep:#B4400F;
   --accent-soft:#FAEEE8;
   --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  --serif:"Bodoni Moda",Didot,"Times New Roman",serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --wrap:1320px;
   --pad:clamp(20px,4vw,56px);
@@ -92,7 +91,6 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
 .mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.serif{font-family:var(--serif);font-style:italic;font-weight:400}
 .accent{color:var(--accent)}
 
 /* ---------- header ---------- */
@@ -135,7 +133,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .mnav{position:fixed;inset:0;z-index:55;background:var(--bg);padding:112px var(--pad) 40px;display:none;flex-direction:column;gap:4px}
 .mnav.is-open{display:flex}
 .mnav a{display:flex;align-items:baseline;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line);font-size:26px;font-weight:700;letter-spacing:-.03em}
-.mnav a span{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.14em;font-weight:400}
+.mnav a span{font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:.16em;font-weight:600;font-variant-numeric:tabular-nums}
 .mnav .mnav__foot{margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:28px;color:var(--charcoal);font-size:13.5px;border-top:1px solid var(--line)}
 
 /* ---------- progress ---------- */
@@ -206,8 +204,9 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 /* ---------- sections ---------- */
 .sec{position:relative;padding-block:clamp(72px,9.5vw,140px)}
 .sec__head{display:flex;align-items:center;gap:14px;margin-bottom:clamp(26px,3.6vw,44px)}
-.sec__num{font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.02em;color:var(--accent)}
-.sec__name{font-family:var(--mono);font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--charcoal)}
+.sec__num{font-family:var(--sans);font-weight:800;font-size:11.5px;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1}
+.sec__name{font-family:var(--sans);font-weight:700;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--charcoal)}
+.sec__head .sec__num::after{content:"/";margin-left:7px;font-weight:500;color:var(--line-2)}
 .sec__rule{flex:1;height:1px;background:var(--line)}
 .h2{font-size:clamp(28px,4.2vw,54px);line-height:1.16;letter-spacing:-.042em;font-weight:800;color:var(--ink)}
 .h2 .pt{color:var(--accent)}
@@ -217,17 +216,18 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 /* about */
 .about{background:var(--paper-2);border-top:1px solid var(--line)}
 .about__grid{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(30px,5.4vw,76px)}
-.about__aside{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;gap:10px;
-  padding-top:6px;border-top:2px solid var(--ink)}
-.about__aside .big{font-family:var(--serif);font-style:italic;font-size:clamp(44px,5vw,64px);line-height:1;color:var(--ink);letter-spacing:-.02em}
-.about__aside .mono{color:var(--charcoal)}
-.about__aside .mono.is-dim{color:var(--muted-2)}
+.about__aside{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;gap:12px;
+  padding-top:13px;border-top:2px solid var(--ink)}
+.about__aside .aside__k{font-family:var(--sans);font-weight:700;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--charcoal);line-height:1}
+.about__aside .aside__big{font-family:var(--sans);font-weight:800;font-size:clamp(24px,2.8vw,34px);line-height:1;letter-spacing:.04em;color:var(--ink)}
+.about__aside .aside__s{font-family:var(--sans);font-weight:600;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2);line-height:1}
 .about__lead{margin-top:24px;max-width:56ch;font-size:clamp(15px,1.35vw,17.5px);line-height:1.9;color:var(--charcoal)}
 .about__lead strong{color:var(--ink);font-weight:600}
-.quote{margin-top:clamp(26px,3.6vw,42px);padding:4px 0 4px 24px;border-left:1px solid var(--accent);max-width:58ch}
-.quote p{color:var(--charcoal);font-size:14.5px;line-height:1.9}
-.quote strong{color:var(--ink);font-weight:600}
-.quote q{display:block;margin-top:12px;quotes:none;font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.9vw,23px);line-height:1.6;color:var(--ink)}
+.quote{margin-top:clamp(26px,3.6vw,42px);padding:clamp(4px,.8vw,8px) 0 clamp(4px,.8vw,8px) clamp(18px,2vw,26px);border-left:2px solid var(--ink);max-width:60ch}
+.quote__p{color:var(--charcoal);font-size:clamp(14.5px,1.32vw,16.5px);line-height:1.95;letter-spacing:-.005em}
+.quote__p strong{color:var(--ink);font-weight:700}
+.quote__q{margin-top:clamp(14px,1.8vw,20px);font-family:var(--sans);font-weight:800;font-size:clamp(19px,2.25vw,28px);line-height:1.5;letter-spacing:-.04em;color:var(--ink)}
+.quote__q .hl{background:linear-gradient(transparent 64%,var(--accent-soft) 64%)}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:clamp(24px,3.2vw,34px)}
 .chips li{border:1px solid var(--line-2);border-radius:2px;padding:7px 13px;font-size:12px;color:var(--charcoal);background:var(--paper)}
 .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(34px,4.4vw,52px)}
@@ -251,8 +251,13 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   padding:clamp(22px,2.5vw,32px) clamp(10px,1.4vw,18px);border-bottom:1px solid var(--line);
   transition:background .4s var(--ease),color .4s}
 .strength:hover{background:var(--paper)}
-.strength__n{font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.04em;color:var(--muted-2);padding-top:4px;transition:color .3s}
-.strength:hover .strength__n{color:var(--accent)}
+.strength__n{display:inline-flex;flex-direction:column;align-items:center;gap:3px;align-self:start;
+  min-width:58px;padding:9px 8px 8px;border:1px solid var(--line-2);background:var(--paper);
+  transition:border-color .3s,background .3s}
+.strength__n b{font-family:var(--sans);font-weight:600;font-size:8px;letter-spacing:.2em;color:var(--muted);line-height:1}
+.strength__n em{font-style:normal;font-family:var(--sans);font-weight:800;font-size:17px;letter-spacing:-.01em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.strength:hover .strength__n{border-color:var(--ink)}
+.strength:hover .strength__n em{color:var(--accent)}
 .strength__en{display:block;margin-bottom:7px;font-family:var(--mono);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .strength__t h3{font-size:clamp(17px,1.95vw,22px);font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1.42}
 .strength__d{font-size:13.5px;line-height:1.85;color:var(--charcoal)}
@@ -266,10 +271,14 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .step__media img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform 1.1s var(--ease)}
 .step:hover .step__media img{transform:scale(1.025)}
 .step__body{display:flex;flex-direction:column;gap:12px}
-.step__top{display:flex;align-items:center;gap:12px}
-.step__n{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--accent);letter-spacing:.02em}
-.step__line{flex:1;height:1px;background:var(--line);max-width:110px}
-.step__eng{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.step__top{display:flex;align-items:center;gap:0}
+.step__n{display:inline-flex;align-items:baseline;gap:7px;flex:none;background:var(--ink);color:#fff;padding:8px 11px 9px;transition:background .3s}
+.step__n b{font-family:var(--sans);font-weight:600;font-size:8px;letter-spacing:.2em;color:rgba(255,255,255,.62);line-height:1}
+.step__n em{font-style:normal;font-family:var(--sans);font-weight:800;font-size:13.5px;letter-spacing:.02em;line-height:1;font-variant-numeric:tabular-nums}
+.step__line{position:relative;flex:1;height:1px;background:var(--line-2);max-width:none}
+.step__line::before{content:"";position:absolute;left:0;top:-2.5px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.step__line::after{content:"";position:absolute;right:0;top:-1.5px;width:4px;height:4px;border-radius:50%;background:var(--line-2)}
+.step__eng{margin-left:12px;font-family:var(--sans);font-weight:600;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .step__t{font-size:clamp(21px,2.7vw,32px);font-weight:800;letter-spacing:-.04em;color:var(--ink);line-height:1.2}
 .step__d{color:var(--charcoal);font-size:14px;line-height:1.85;max-width:46ch}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
@@ -427,7 +436,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 @media (max-width:1080px){
   .about__grid{grid-template-columns:1fr}
   .about__aside{position:static;flex-direction:row;align-items:baseline;gap:14px;border-top:0;padding-top:0}
-  .about__aside .big{font-size:34px;line-height:1}
+  .about__aside .aside__big{font-size:24px;line-height:1}
   .strengths__head,.process__head{grid-template-columns:1fr;align-items:start}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ftr__top{grid-template-columns:1fr}
@@ -445,8 +454,10 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   .contact__grid{grid-template-columns:1fr}
   .trust{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr}
-  .strength{grid-template-columns:44px minmax(0,1fr);gap:10px 14px;padding-inline:0}
-  .strength__d{grid-column:2}
+  .strength{grid-template-columns:minmax(0,1fr);gap:10px 14px;padding-inline:0}
+  .strength__n{flex-direction:row;align-items:baseline;gap:6px;min-width:0;padding:5px 9px 6px}
+  .strength__n em{font-size:13px}
+  .strength__d{grid-column:auto}
   .ftr__biz{grid-template-columns:1fr 1fr}
 }
 @media (max-width:620px){
@@ -571,9 +582,9 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   <section class="sec about" id="about">
     <div class="wrap about__grid">
       <aside class="about__aside reveal">
-        <span class="mono">01 — Studio</span>
-        <span class="big">Road</span>
-        <span class="mono is-dim">Film / Ulsan</span>
+        <span class="aside__k">01 — Studio</span>
+        <span class="aside__big">ROADFILM</span>
+        <span class="aside__s">Ulsan / Korea</span>
       </aside>
       <div class="about__body">
         <h2 class="h2 reveal">어디든,<br>영상이 필요한 곳에<span class="pt">.</span></h2>
@@ -583,8 +594,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         </p>
 
         <div class="quote reveal">
-          <p><strong>‘로드(Road)’</strong>는 빈 도화지에서 완성된 프레임에 이르기까지, 영상 제작의 혼란스럽지만 영감 넘치고 세밀한 여정을 의미합니다.</p>
-          <q>시각적 스토리텔링은 당신이 무엇을 보느냐가 아니라, 무엇을 느끼느냐에 관한 것입니다.</q>
+          <p class="quote__p"><strong>로드(Road)</strong>는 하나의 영감이 이야기가 되고, 그 이야기가 영상으로 완성되기까지의 모든 여정을 담습니다.</p>
+          <p class="quote__q">우리는 눈에 보이는 장면을 넘어,<br><span class="hl">마음에 남는 이야기</span>를 만듭니다.</p>
         </div>
 
         <ul class="chips reveal">
@@ -638,27 +649,27 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 
       <div class="strengths__list">
         <article class="strength reveal">
-          <span class="strength__n">01</span>
+          <span class="strength__n"><b>CORE</b><em>01</em></span>
           <div class="strength__t"><span class="strength__en">Versatility</span><h3>전 장르를 아우르는 폭넓은 스펙트럼</h3></div>
           <p class="strength__d">장르의 경계를 두지 않습니다. 기업 홍보영상부터 뮤직비디오, 현장 스케치까지. 프로젝트의 본질을 꿰뚫는 최적의 시각적 솔루션을 제안합니다.</p>
         </article>
         <article class="strength reveal">
-          <span class="strength__n">02</span>
+          <span class="strength__n"><b>CORE</b><em>02</em></span>
           <div class="strength__t"><span class="strength__en">All-in-one Process</span><h3>기획부터 포스트 프로덕션까지 원스톱</h3></div>
           <p class="strength__d">기획, 촬영, 그리고 감각적인 색보정과 편집까지. 전 과정을 내부에서 직접 핸들링하여 타협 없는 압도적 퀄리티를 보장합니다.</p>
         </article>
         <article class="strength reveal">
-          <span class="strength__n">03</span>
+          <span class="strength__n"><b>CORE</b><em>03</em></span>
           <div class="strength__t"><span class="strength__en">Visual Narrative</span><h3>본질을 꿰뚫는 시각적 스토리텔링</h3></div>
           <p class="strength__d">화려한 기술 뒤에 숨겨진 진짜 이야기를 찾습니다. 피사체의 가장 빛나는 찰나를 포착하여 마음을 움직이는 ‘힘이 있는 영상’을 완성합니다.</p>
         </article>
         <article class="strength reveal">
-          <span class="strength__n">04</span>
+          <span class="strength__n"><b>CORE</b><em>04</em></span>
           <div class="strength__t"><span class="strength__en">Timeless Value</span><h3>깊은 잔상을 남기는 영상</h3></div>
           <p class="strength__d">휘발되는 유행을 쫓지 않습니다. 트렌디한 감각에 변치 않는 미학을 더해, 시간이 흘러도 잊혀지지 않는 ‘기억에 남는 영상’을 제작합니다.</p>
         </article>
         <article class="strength reveal">
-          <span class="strength__n">05</span>
+          <span class="strength__n"><b>CORE</b><em>05</em></span>
           <div class="strength__t"><span class="strength__en">Partner on the Road</span><h3>당신의 여정에 함께하는 든든한 러닝메이트</h3></div>
           <p class="strength__d">단순한 제작사가 아닙니다. 기획의 첫걸음부터 마지막 컷이 완성될 때까지, 당신의 비전을 향해 함께 걷고 고민하는 가장 완벽한 파트너가 되겠습니다.</p>
         </article>
@@ -674,7 +685,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <div class="sec__head" style="margin-bottom:16px">
             <span class="sec__num">03</span><span class="sec__name">Process</span><span class="sec__rule"></span>
           </div>
-          <h2 class="h2">빈 도화지에서<br>완성된 프레임까지<span class="pt">.</span></h2>
+          <h2 class="h2">아이디어에서<br>완성된 영상까지<span class="pt">.</span></h2>
         </div>
         <p class="lead reveal">다섯 단계로 진행됩니다. 각 단계마다 무엇을 결정하고 무엇을 준비하는지 투명하게 공유해, 촬영장에서의 변수와 소통 비용을 줄입니다.</p>
       </div>
@@ -683,7 +694,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <article class="step reveal">
           <div class="step__media"><img src="assets/process-1.jpg" alt="기획 단계 — 스크립트와 스토리보드를 검토하는 책상" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n">01</span><span class="step__line"></span><span class="step__eng">Planning</span></div>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>01</em></span><span class="step__line"></span><span class="step__eng">Planning</span></div>
             <h3 class="step__t">기획</h3>
             <p class="step__d">모든 훌륭한 영상의 초석입니다. 심층적인 디스커버리 세션을 통해 귀하의 목표, 타겟 고객 및 핵심 메시지를 파악하는 것부터 시작합니다.</p>
             <ul class="tags"><li>디스커버리 콜</li><li>무드 보드</li><li>크리에이티브 전략</li><li>프로젝트 타임라인</li></ul>
@@ -693,7 +704,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <article class="step reveal">
           <div class="step__media"><img src="assets/process-2.jpg" alt="프리 프로덕션 단계 — 스토리보드와 캐스팅 보드" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n">02</span><span class="step__line"></span><span class="step__eng">Pre-production</span></div>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>02</em></span><span class="step__line"></span><span class="step__eng">Pre-production</span></div>
             <h3 class="step__t">프리 프로덕션</h3>
             <p class="step__d">비전이 구체화되는 단계입니다. 제작을 위한 물류 관리, 내러티브 구성, 최적의 장소 섭외 및 출연진 캐스팅을 진행합니다.</p>
             <ul class="tags"><li>시나리오 작성</li><li>스토리보드</li><li>로케이션 헌팅</li><li>캐스팅</li></ul>
@@ -703,7 +714,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <article class="step reveal">
           <div class="step__media"><img src="assets/process-3.jpg" alt="프로덕션 단계 — 촬영 카메라와 조명" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n">03</span><span class="step__line"></span><span class="step__eng">Production</span></div>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>03</em></span><span class="step__line"></span><span class="step__eng">Production</span></div>
             <h3 class="step__t">프로덕션</h3>
             <p class="step__d">본격적인 촬영이 시작됩니다. 숙련된 전문가 팀이 최첨단 장비를 활용하여 압도적인 영상미와 선명한 오디오를 담아냅니다.</p>
             <ul class="tags"><li>현장 촬영</li><li>조명 디자인</li><li>동시 녹음</li><li>연출 및 감독</li></ul>
@@ -713,7 +724,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <article class="step reveal">
           <div class="step__media"><img src="assets/process-4.jpg" alt="포스트 프로덕션 단계 — 편집과 색보정" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n">04</span><span class="step__line"></span><span class="step__eng">Post-production</span></div>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>04</em></span><span class="step__line"></span><span class="step__eng">Post-production</span></div>
             <h3 class="step__t">포스트 프로덕션</h3>
             <p class="step__d">편집의 마법이 일어나는 곳입니다. 컷 편집, 컬러 그레이딩, 사운드 디자인을 통해 원본 푸티지를 세련된 영상 걸작으로 완성합니다.</p>
             <ul class="tags"><li>영상 편집</li><li>색 보정</li><li>사운드 디자인</li><li>모션 그래픽</li></ul>
@@ -723,7 +734,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <article class="step reveal">
           <div class="step__media"><img src="assets/process-5.jpg" alt="최종 납품 단계 — 클래퍼보드와 납품 박스" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n">05</span><span class="step__line"></span><span class="step__eng">Delivery</span></div>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>05</em></span><span class="step__line"></span><span class="step__eng">Delivery</span></div>
             <h3 class="step__t">최종 납품</h3>
             <p class="step__d">배포 준비 완료. 최종 검토를 거쳐 각 플랫폼에 최적화된 고해상도 파일을 전달하여 프로젝트를 마무리합니다.</p>
             <ul class="tags"><li>최종 검토</li><li>소셜 미디어 최적화</li><li>에셋 전달</li><li>아카이빙</li></ul>
