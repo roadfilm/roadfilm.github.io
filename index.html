@@ -299,11 +299,6 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .wedding__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,3vw,32px)}
 .wedding__note{margin-top:16px;font-family:var(--mono);font-size:9.5px;line-height:1.9;letter-spacing:.1em;color:var(--muted)}
 .wedding__gallery{display:flex;flex-direction:column;justify-content:flex-start;align-self:start;gap:clamp(10px,1.4vw,16px)}
-.wedding__main{margin:0;background:var(--bg);border:1px solid var(--line);padding:8px}
-.wedding__main img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.wedding__main figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:8px 14px;padding:11px 4px 3px;flex-wrap:wrap}
-.wedding__main figcaption span{font-family:var(--mono);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.wedding__main figcaption b{font-size:12px;font-weight:600;letter-spacing:.05em;color:var(--ink)}
 .wedding__duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,16px)}
 .wedding__duo figure{margin:0;background:var(--bg);border:1px solid var(--line);padding:7px}
 .wedding__duo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
@@ -510,7 +505,10 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   .brand__txt b{font-size:17px}
   .brand__txt i{font-size:8.5px;letter-spacing:.22em}
   .btn--sm{padding:0 13px;font-size:12px}
-  .wedding__duo{grid-template-columns:1fr}
+  .wedding__duo{gap:8px}
+  .wedding__duo figure{padding:5px}
+  .wedding__duo .wedding__badge{width:30px;height:30px;font-size:8px}
+  .wedding__label{font-size:7.5px;letter-spacing:.08em;left:7px;bottom:7px;padding:3px 5px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -719,9 +717,9 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <div class="sec__head" style="margin-bottom:16px">
             <span class="sec__num">03</span><span class="sec__name">Process</span><span class="sec__rule"></span>
           </div>
-          <h2 class="h2">아이디어에서<br>완성된 영상까지<span class="pt">.</span></h2>
+          <h2 class="h2">하나의 아이디어에서<br>완성된 영상까지<span class="pt">.</span></h2>
         </div>
-        <p class="lead reveal">다섯 단계로 진행됩니다. 각 단계마다 무엇을 결정하고 무엇을 준비하는지 투명하게 공유해, 촬영장에서의 변수와 소통 비용을 줄입니다.</p>
+        <p class="lead reveal">영상 제작은 기획부터 최종 납품까지 다섯 단계로 진행됩니다. 단계별 진행 과정과 주요 사항을 공유하며 체계적으로 프로젝트를 완성해 나갑니다.</p>
       </div>
 
       <div class="steps">
@@ -730,38 +728,38 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <div class="step__body">
             <div class="step__top"><span class="step__n"><b>STEP</b><em>01</em></span><span class="step__line"></span><span class="step__eng">Planning</span></div>
             <h3 class="step__t">기획</h3>
-            <p class="step__d">모든 훌륭한 영상의 초석입니다. 심층적인 디스커버리 세션을 통해 귀하의 목표, 타겟 고객 및 핵심 메시지를 파악하는 것부터 시작합니다.</p>
-            <ul class="tags"><li>디스커버리 콜</li><li>무드 보드</li><li>크리에이티브 전략</li><li>프로젝트 타임라인</li></ul>
+            <p class="step__d">고객과의 상담을 통해 영상의 제작 목적과 타깃, 핵심 메시지를 파악합니다. 이를 바탕으로 전체적인 콘셉트와 제작 방향, 일정을 수립합니다.</p>
+            <ul class="tags"><li>제작 상담</li><li>콘셉트 설정</li><li>기획안 구성</li><li>일정 수립</li></ul>
           </div>
         </article>
 
         <article class="step reveal">
-          <div class="step__media"><img src="assets/process-2.jpg" alt="프리 프로덕션 단계 — 스토리보드와 캐스팅 보드" loading="lazy" width="1400" height="788"></div>
+          <div class="step__media"><img src="assets/process-2.jpg" alt="촬영 준비 단계 — 스토리보드와 로케이션 보드" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n"><b>STEP</b><em>02</em></span><span class="step__line"></span><span class="step__eng">Pre-production</span></div>
-            <h3 class="step__t">프리 프로덕션</h3>
-            <p class="step__d">비전이 구체화되는 단계입니다. 제작을 위한 물류 관리, 내러티브 구성, 최적의 장소 섭외 및 출연진 캐스팅을 진행합니다.</p>
-            <ul class="tags"><li>시나리오 작성</li><li>스토리보드</li><li>로케이션 헌팅</li><li>캐스팅</li></ul>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>02</em></span><span class="step__line"></span><span class="step__eng">Pre-Production</span></div>
+            <h3 class="step__t">촬영 준비</h3>
+            <p class="step__d">확정된 기획안을 바탕으로 시나리오와 스토리보드를 구체화합니다. 촬영 장소와 출연진, 장비 등 원활한 촬영을 위한 세부 사항을 준비합니다.</p>
+            <ul class="tags"><li>시나리오 작성</li><li>스토리보드</li><li>촬영 장소 섭외</li><li>출연진 섭외</li></ul>
           </div>
         </article>
 
         <article class="step reveal">
-          <div class="step__media"><img src="assets/process-3.jpg" alt="프로덕션 단계 — 촬영 카메라와 조명" loading="lazy" width="1400" height="788"></div>
+          <div class="step__media"><img src="assets/process-3.jpg" alt="촬영 단계 — 촬영 카메라와 조명" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
             <div class="step__top"><span class="step__n"><b>STEP</b><em>03</em></span><span class="step__line"></span><span class="step__eng">Production</span></div>
-            <h3 class="step__t">프로덕션</h3>
-            <p class="step__d">본격적인 촬영이 시작됩니다. 숙련된 전문가 팀이 최첨단 장비를 활용하여 압도적인 영상미와 선명한 오디오를 담아냅니다.</p>
-            <ul class="tags"><li>현장 촬영</li><li>조명 디자인</li><li>동시 녹음</li><li>연출 및 감독</li></ul>
+            <h3 class="step__t">촬영</h3>
+            <p class="step__d">기획안과 촬영 계획을 바탕으로 본격적인 촬영을 진행합니다. 현장 상황에 맞춰 연출, 조명, 음향 등을 조율하며 필요한 장면을 담아냅니다.</p>
+            <ul class="tags"><li>현장 촬영</li><li>조명 연출</li><li>동시 녹음</li><li>연출 및 감독</li></ul>
           </div>
         </article>
 
         <article class="step reveal">
-          <div class="step__media"><img src="assets/process-4.jpg" alt="포스트 프로덕션 단계 — 편집과 색보정" loading="lazy" width="1400" height="788"></div>
+          <div class="step__media"><img src="assets/process-4.jpg" alt="후반 작업 단계 — 편집과 색보정" loading="lazy" width="1400" height="788"></div>
           <div class="step__body">
-            <div class="step__top"><span class="step__n"><b>STEP</b><em>04</em></span><span class="step__line"></span><span class="step__eng">Post-production</span></div>
-            <h3 class="step__t">포스트 프로덕션</h3>
-            <p class="step__d">편집의 마법이 일어나는 곳입니다. 컷 편집, 컬러 그레이딩, 사운드 디자인을 통해 원본 푸티지를 세련된 영상 걸작으로 완성합니다.</p>
-            <ul class="tags"><li>영상 편집</li><li>색 보정</li><li>사운드 디자인</li><li>모션 그래픽</li></ul>
+            <div class="step__top"><span class="step__n"><b>STEP</b><em>04</em></span><span class="step__line"></span><span class="step__eng">Post-Production</span></div>
+            <h3 class="step__t">후반 작업</h3>
+            <p class="step__d">촬영된 영상을 바탕으로 편집, 색보정, 사운드 디자인 등의 후반 작업을 진행합니다. 고객의 피드백을 반영하여 기획 의도에 맞는 영상으로 완성합니다.</p>
+            <ul class="tags"><li>영상 편집</li><li>색보정</li><li>사운드 디자인</li><li>모션 그래픽</li></ul>
           </div>
         </article>
 
@@ -770,8 +768,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <div class="step__body">
             <div class="step__top"><span class="step__n"><b>STEP</b><em>05</em></span><span class="step__line"></span><span class="step__eng">Delivery</span></div>
             <h3 class="step__t">최종 납품</h3>
-            <p class="step__d">배포 준비 완료. 최종 검토를 거쳐 각 플랫폼에 최적화된 고해상도 파일을 전달하여 프로젝트를 마무리합니다.</p>
-            <ul class="tags"><li>최종 검토</li><li>소셜 미디어 최적화</li><li>에셋 전달</li><li>아카이빙</li></ul>
+            <p class="step__d">최종 검토를 거쳐 영상의 활용 목적과 송출 매체에 적합한 형식으로 결과물을 제공합니다. 완성된 영상 파일을 전달하며 프로젝트를 마무리합니다.</p>
+            <ul class="tags"><li>최종 검토</li><li>매체별 최적화</li><li>영상 파일 전달</li><li>제작 자료 보관</li></ul>
           </div>
         </article>
       </div>
@@ -840,13 +838,6 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         </div>
 
         <div class="wedding__gallery reveal">
-          <figure class="wedding__main">
-            <button class="wedding__play" type="button" data-wedding-video="rzvnyRiEoEM" data-wedding-cat="Wedding Film · Highlight" data-wedding-title="본식 하이라이트 샘플" data-wedding-desc="예식의 시작부터 마지막 인사까지, 감정이 살아 있는 장면을 골라 엮은 본식 하이라이트 필름입니다." aria-label="본식 하이라이트 샘플 영상 재생">
-              <img src="assets/wedding-hl.jpg" alt="로드필름 본식 하이라이트 샘플 — 신부와 어머니의 순간" loading="lazy" width="1280" height="720">
-              <span class="wedding__badge" aria-hidden="true">▶</span>
-            </button>
-            <figcaption><span>WEDDING HIGHLIGHT · 2026</span><b>본식 하이라이트 샘플</b></figcaption>
-          </figure>
           <div class="wedding__duo">
             <figure>
               <button class="wedding__play" type="button" data-wedding-video="3waSevHvQAQ" data-wedding-cat="Pre-Wedding · Screen &amp; SNS" data-wedding-title="프리웨딩 · 식전영상 샘플" data-wedding-desc="웨딩 스튜디오 촬영과 함께 담은 식전영상입니다. 예식 당일 홀 스크린은 물론 인스타그램·모바일 청첩장에도 활용하실 수 있습니다." aria-label="프리웨딩 식전영상 샘플 영상 재생">
@@ -856,10 +847,24 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
               </button>
             </figure>
             <figure>
-              <button class="wedding__play" type="button" data-wedding-video="JZZpdMVN5lo" data-wedding-cat="Wedding Film · Ceremony" data-wedding-title="본식 샘플" data-wedding-desc="예식 전 과정을 다큐멘터리로 기록한 본식 필름입니다. 시그니처 컬러 그레이딩으로 마무리합니다." aria-label="본식 샘플 영상 재생">
-                <img src="assets/wedding-ceremony.jpg" alt="로드필름 본식 샘플 — 예식 현장 장면" loading="lazy" width="480" height="270">
+              <button class="wedding__play" type="button" data-wedding-video="HFvypHN5We4" data-wedding-cat="Wedding Film · Before" data-wedding-title="1. 식전 샘플" data-wedding-desc="예식을 시작하기 전, 하객을 맞이하며 열리는 웨딩 필름의 첫 장면입니다. 로드필름 본식 필름의 1부입니다." aria-label="1. 식전 샘플 영상 재생">
+                <img src="assets/wedding-before.jpg" alt="로드필름 웨딩 필름 1. 식전 — 식전 장면" loading="lazy" width="1280" height="720">
                 <span class="wedding__badge" aria-hidden="true">▶</span>
-                <span class="wedding__label">본식</span>
+                <span class="wedding__label">1. 식전</span>
+              </button>
+            </figure>
+            <figure>
+              <button class="wedding__play" type="button" data-wedding-video="JZZpdMVN5lo" data-wedding-cat="Wedding Film · Ceremony" data-wedding-title="2. 본식 샘플" data-wedding-desc="예식 전 과정을 다큐멘터리로 기록한 본식 필름입니다. 시그니처 컬러 그레이딩으로 마무리합니다." aria-label="2. 본식 샘플 영상 재생">
+                <img src="assets/wedding-ceremony.jpg" alt="로드필름 웨딩 필름 2. 본식 — 예식 현장 장면" loading="lazy" width="1280" height="720">
+                <span class="wedding__badge" aria-hidden="true">▶</span>
+                <span class="wedding__label">2. 본식</span>
+              </button>
+            </figure>
+            <figure>
+              <button class="wedding__play" type="button" data-wedding-video="YxgN3NwMzPE" data-wedding-cat="Wedding Film · After" data-wedding-title="3. 식후 샘플" data-wedding-desc="예식이 끝난 뒤 이어지는 축하와 인사의 순간을 담은 웨딩 필름의 마지막 장면입니다." aria-label="3. 식후 샘플 영상 재생">
+                <img src="assets/wedding-after.jpg" alt="로드필름 웨딩 필름 3. 식후 — 식후 장면" loading="lazy" width="1280" height="720">
+                <span class="wedding__badge" aria-hidden="true">▶</span>
+                <span class="wedding__label">3. 식후</span>
               </button>
             </figure>
           </div>
@@ -876,8 +881,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <div class="sec__head" style="margin-bottom:14px">
             <span class="sec__num">05</span><span class="sec__name">Portfolio</span><span class="sec__rule"></span>
           </div>
-          <h2 class="h2">엄선된 작품들<span class="pt">.</span></h2>
-          <p class="lead" style="margin-top:15px;max-width:52ch">로드필름의 브랜드를 위한 프리미엄 시네마틱 스토리와 커머셜 영상 컬렉션입니다. 올해의 축제 기록은 <strong>아카이빙</strong>으로 모았습니다.</p>
+          <h2 class="h2">우리가 만들어 온 이야기<span class="pt">.</span></h2>
+          <p class="lead" style="margin-top:15px;max-width:52ch">다양한 브랜드와 현장에서 시작된 이야기를 영상으로 담았습니다. 로드필름이 함께한 다양한 프로젝트를 만나보세요.</p>
         </div>
         <div class="filters reveal" id="filters" role="group" aria-label="포트폴리오 분류"></div>
       </div>
