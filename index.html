@@ -281,35 +281,19 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .step:nth-child(even) .step__media{order:2}
 .step:nth-child(even) .step__body{order:1}
 
-/* wedding */
-.wedding{background:var(--paper);border-block:1px solid var(--line)}
-.wedding__head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:end;margin-bottom:clamp(30px,4vw,54px)}
-.wedding__stamp{display:flex;flex-direction:column;align-items:flex-end;gap:9px;padding-bottom:8px;text-align:right}
-.wedding__stamp .mono{letter-spacing:.2em;white-space:nowrap}
-.wedding__stamp b{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
-.wedding__stamp b span{font-family:var(--mono);font-weight:400;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-left:7px}
-.wedding__grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4.4vw,64px);align-items:start}
-.wedding__lead{max-width:46ch}
-.wfeat{margin-top:clamp(24px,3vw,34px);border-top:1px solid var(--line-2)}
-.wfeat li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:clamp(10px,1.6vw,20px);padding:clamp(16px,1.9vw,22px) 0;border-bottom:1px solid var(--line)}
-.wfeat__n{font-family:var(--sans);font-weight:800;font-size:11px;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.5;padding-top:2px}
-.wfeat__t{font-size:15.5px;font-weight:700;color:var(--ink);letter-spacing:-.025em;line-height:1.42}
-.wfeat__t em{font-style:normal;display:block;margin-bottom:5px;font-family:var(--mono);font-size:9px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.wfeat__d{margin-top:6px;font-size:13px;line-height:1.8;color:var(--charcoal)}
-.wedding__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,3vw,32px)}
-.wedding__note{margin-top:16px;font-family:var(--mono);font-size:9.5px;line-height:1.9;letter-spacing:.1em;color:var(--muted)}
-.wedding__gallery{display:flex;flex-direction:column;justify-content:flex-start;align-self:start;gap:clamp(10px,1.4vw,16px)}
-.wedding__duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,16px)}
-.wedding__duo figure{margin:0;background:var(--bg);border:1px solid var(--line);padding:7px}
-.wedding__duo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
-.wedding__play{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;overflow:hidden;line-height:0}
-.wedding__play img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:opacity .3s ease,transform .6s ease}
-.wedding__play:hover img{opacity:.88;transform:scale(1.02)}
-.wedding__play:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.wedding__badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;padding-left:3px;background:rgba(20,18,16,.55);border:1px solid rgba(255,255,255,.55);color:#fff;font-size:11px;line-height:1;transition:background .3s ease,border-color .3s ease}
-.wedding__play:hover .wedding__badge{background:var(--accent);border-color:var(--accent)}
-.wedding__duo .wedding__badge{width:34px;height:34px;font-size:9px;padding-left:2px}
-.modal.is-sample .modal__navs{display:none}
+/* wedding teaser */
+.wedding{background:var(--paper);border-block:1px solid var(--line);
+  background-image:radial-gradient(90% 80% at 8% 0%,rgba(217,83,30,.05),transparent 62%)}
+.wedding__grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,4.6vw,66px);align-items:center}
+.wedding__body .h2{max-width:14em}
+.wedding__lead{margin-top:clamp(16px,2.2vw,22px);max-width:44ch}
+.wedding__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,3vw,34px)}
+.wedding__media{margin:0;background:var(--paper);border:1px solid var(--line);padding:9px;
+  box-shadow:0 34px 62px -48px rgba(17,17,17,.5)}
+.wedding__media img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.wedding__cap{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 3px 2px;
+  font-family:var(--mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.wedding__cap i{width:16px;height:1px;background:var(--line-2)}
 
 /* portfolio */
 .work{background:var(--bg)}
@@ -458,16 +442,11 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .reveal.in{opacity:1;transform:none}
 
 /* responsive */
-@media (min-width:1081px){
-  .wedding__gallery{position:sticky;top:104px}
-}
 @media (max-width:1080px){
   .about__grid{grid-template-columns:1fr}
   .about__aside{position:static;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:8px 14px;border-top:0;padding-top:0}
   .about__aside .aside__big{font-size:24px;line-height:1}
   .strengths__head,.process__head{grid-template-columns:1fr;align-items:start}
-  .wedding__head{grid-template-columns:1fr;align-items:start}
-  .wedding__stamp{align-items:flex-start;text-align:left;padding-bottom:0}
   .wedding__grid{grid-template-columns:1fr;gap:clamp(24px,4vw,36px)}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ftr__top{grid-template-columns:1fr}
@@ -507,9 +486,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   .brand__txt b{font-size:17px}
   .brand__txt i{font-size:8.5px;letter-spacing:.22em}
   .btn--sm{padding:0 13px;font-size:12px}
-  .wedding__duo{gap:8px}
-  .wedding__duo figure{padding:5px}
-  .wedding__duo .wedding__badge{width:30px;height:30px;font-size:8px}
+  .wedding__cap{font-size:8.5px;letter-spacing:.14em}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -533,8 +510,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
     <nav class="nav" aria-label="주 메뉴">
       <a href="#about">회사 소개</a>
       <a href="#process">프로세스</a>
+      <a href="#work">포트폴리오</a>
       <a href="#wedding">웨딩 필름</a>
-      <a href="#portfolio">포트폴리오</a>
       <a href="#contact">문의하기</a>
     </nav>
     <div class="hdr__right">
@@ -548,8 +525,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   <a href="#about">회사 소개 <span>01</span></a>
   <a href="#strengths">강점 <span>02</span></a>
   <a href="#process">프로세스 <span>03</span></a>
-  <a href="#wedding">웨딩 필름 <span>04</span></a>
-  <a href="#portfolio">포트폴리오 <span>05</span></a>
+  <a href="#work">포트폴리오 <span>04</span></a>
+  <a href="#wedding">웨딩 필름 <span>05</span></a>
   <a href="#contact">문의하기 <span>06</span></a>
   <div class="mnav__foot">
     <span>roadfilm_@naver.com</span>
@@ -575,7 +552,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         </p>
         <div class="hero__cta">
           <a class="btn btn--ink" href="#contact">영상 제작 문의 <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="btn btn--line" href="#portfolio">포트폴리오 보기</a>
+          <a class="btn btn--line" href="#work">포트폴리오 보기</a>
           <a class="btn btn--line" href="assets/roadfilm-profile-2026.pdf" download="로드필름_회사소개서_2026.pdf" aria-label="로드필름 회사소개서 PDF 다운로드"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4.5 20h15"/></svg>회사소개서 다운로드</a>
           <button class="filmbtn" type="button" data-film aria-label="2025 SHOWREEL 재생 (소리 켜기, 1분 42초)">
             <span class="filmbtn__ic" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span>
@@ -623,7 +600,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   <section class="sec about" id="about">
     <div class="wrap about__grid">
       <aside class="about__aside reveal">
-        <span class="aside__k">01 — Studio</span>
+        <span class="aside__k">01 / About</span>
         <span class="aside__big">ROADFILM</span>
         <span class="aside__s">Ulsan / Korea</span>
       </aside>
@@ -778,106 +755,14 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
     </div>
   </section>
 
-  <!-- WEDDING -->
-  <section class="sec wedding" id="wedding">
-    <div class="wrap">
-      <div class="wedding__head">
-        <div class="reveal">
-          <div class="sec__head" style="margin-bottom:16px">
-            <span class="sec__num">04</span><span class="sec__name">Wedding Film</span><span class="sec__rule"></span>
-          </div>
-          <h2 class="h2">본식의 하루를,<br>영화처럼 남깁니다<span class="pt">.</span></h2>
-        </div>
-        <div class="wedding__stamp reveal">
-          <span class="mono">Ulsan · Busan · Gyeongju</span>
-          <b>2026 — 2027 <span>예약 오픈</span></b>
-        </div>
-      </div>
-
-      <div class="wedding__grid">
-        <div class="wedding__body reveal">
-          <p class="lead wedding__lead">
-            로드필름이 본식 웨딩 필름을 시작합니다. 울산 · 부산 · 경주 어느 예식장이든, 두 사람의 하루에 직접 함께 갑니다.
-            화려한 연출보다 그날의 공기와 표정을 오래 남기는 기록에 집중합니다.
-          </p>
-
-          <ul class="wfeat">
-            <li>
-              <span class="wfeat__n">01</span>
-              <div>
-                <p class="wfeat__t"><em>Two Cameras · Double Angle</em>전 상품 2인 2캠, 더블 앵글</p>
-                <p class="wfeat__d">촬영자 2인 · 카메라 2대가 기본입니다. 대표 감독과 공동 창업 팀원이 함께 현장에 투입되어 신랑과 신부의 시선, 하객의 표정을 동시에 담습니다. 한 대에 문제가 생겨도 그 순간은 다른 한 대에 남습니다.</p>
-              </div>
-            </li>
-            <li>
-              <span class="wfeat__n">02</span>
-              <div>
-                <p class="wfeat__t"><em>Cinematic Highlight</em>그날의 감정만 골라 담은 하이라이트</p>
-                <p class="wfeat__d">예식의 시작부터 마지막 인사까지, 감정이 살아 있는 장면을 골라 시네마틱 하이라이트 필름으로 엮습니다.</p>
-              </div>
-            </li>
-            <li>
-              <span class="wfeat__n">03</span>
-              <div>
-                <p class="wfeat__t"><em>Full Documentary · Color Grading</em>본식 전체 기록과 시그니처 색보정</p>
-                <p class="wfeat__d">본식 전 과정을 다큐멘터리로 남기고, 로드필름 시그니처 컬러 그레이딩으로 마무리합니다. 하이라이트 한 편과 그날 전체의 기록을 함께 드립니다.</p>
-              </div>
-            </li>
-            <li>
-              <span class="wfeat__n">04</span>
-              <div>
-                <p class="wfeat__t"><em>PRE-WEDDING · SCREEN &amp; SNS</em>식전영상 · 스튜디오 촬영 동행</p>
-                <p class="wfeat__d">웨딩 스튜디오 촬영 날 함께 동행해 두 사람의 자연스러운 움직임을 영상으로 담습니다. 예식 당일 홀 스크린 식전영상은 물론, 인스타그램이나 모바일 청첩장에 올려 결혼 소식을 알리는 용도로도 활용하실 수 있습니다.</p>
-              </div>
-            </li>
-          </ul>
-
-          <div class="wedding__cta">
-            <button class="btn btn--ink" type="button" data-wedding-inq>웨딩 촬영 문의하기 <span class="arr" aria-hidden="true">↗</span></button>
-            <button class="btn btn--line" type="button" data-wedding-video="rzvnyRiEoEM" data-wedding-cat="Wedding Film · Highlight" data-wedding-title="본식 하이라이트 샘플" data-wedding-desc="예식의 시작부터 마지막 인사까지, 감정이 살아 있는 장면을 골라 엮은 본식 하이라이트 필름입니다.">본식 하이라이트 보기</button>
-          </div>
-          <p class="wedding__note">비디오물제작업 신고 제2026-000004호 · 현금영수증·세금계산서 발행 · 모든 일정 2인 2캠</p>
-        </div>
-
-        <div class="wedding__gallery reveal">
-          <div class="wedding__duo">
-            <figure>
-              <button class="wedding__play" type="button" data-wedding-video="3waSevHvQAQ" data-wedding-cat="Pre-Wedding · Screen &amp; SNS" data-wedding-title="프리웨딩 · 식전영상 샘플" data-wedding-desc="웨딩 스튜디오 촬영과 함께 담은 식전영상입니다. 예식 당일 홀 스크린은 물론 인스타그램·모바일 청첩장에도 활용하실 수 있습니다." aria-label="프리웨딩 식전영상 샘플 영상 재생">
-                <img src="assets/wedding-pre.jpg" alt="로드필름 프리웨딩 · 식전영상 샘플 — 스튜디오 촬영 중인 신부" loading="lazy" width="480" height="270">
-                <span class="wedding__badge" aria-hidden="true">▶</span>
-              </button>
-            </figure>
-            <figure>
-              <button class="wedding__play" type="button" data-wedding-video="HFvypHN5We4" data-wedding-cat="Wedding Film · Before" data-wedding-title="1. 식전 샘플" data-wedding-desc="예식을 시작하기 전, 하객을 맞이하며 열리는 웨딩 필름의 첫 장면입니다. 로드필름 본식 필름의 1부입니다." aria-label="1. 식전 샘플 영상 재생">
-                <img src="assets/wedding-before.jpg" alt="로드필름 웨딩 필름 1. 식전 — 식전 장면" loading="lazy" width="1280" height="720">
-                <span class="wedding__badge" aria-hidden="true">▶</span>
-              </button>
-            </figure>
-            <figure>
-              <button class="wedding__play" type="button" data-wedding-video="JZZpdMVN5lo" data-wedding-cat="Wedding Film · Ceremony" data-wedding-title="2. 본식 샘플" data-wedding-desc="예식 전 과정을 다큐멘터리로 기록한 본식 필름입니다. 시그니처 컬러 그레이딩으로 마무리합니다." aria-label="2. 본식 샘플 영상 재생">
-                <img src="assets/wedding-ceremony.jpg" alt="로드필름 웨딩 필름 2. 본식 — 예식 현장 장면" loading="lazy" width="1280" height="720">
-                <span class="wedding__badge" aria-hidden="true">▶</span>
-              </button>
-            </figure>
-            <figure>
-              <button class="wedding__play" type="button" data-wedding-video="YxgN3NwMzPE" data-wedding-cat="Wedding Film · After" data-wedding-title="3. 식후 샘플" data-wedding-desc="예식이 끝난 뒤 이어지는 축하와 인사의 순간을 담은 웨딩 필름의 마지막 장면입니다." aria-label="3. 식후 샘플 영상 재생">
-                <img src="assets/wedding-after.jpg" alt="로드필름 웨딩 필름 3. 식후 — 식후 장면" loading="lazy" width="1280" height="720">
-                <span class="wedding__badge" aria-hidden="true">▶</span>
-              </button>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- PORTFOLIO -->
-  <section class="sec work" id="portfolio">
+  <span id="portfolio" aria-hidden="true"></span>
+  <section class="sec work" id="work">
     <div class="wrap">
       <div class="work__head">
         <div class="reveal">
           <div class="sec__head" style="margin-bottom:14px">
-            <span class="sec__num">05</span><span class="sec__name">Portfolio</span><span class="sec__rule"></span>
+            <span class="sec__num">04</span><span class="sec__name">Portfolio</span><span class="sec__rule"></span>
           </div>
           <h2 class="h2">우리가 만들어 온 이야기<span class="pt">.</span></h2>
           <p class="lead" style="margin-top:15px;max-width:52ch">다양한 브랜드와 현장에서 시작된 이야기를 영상으로 담았습니다. 로드필름이 함께한 다양한 프로젝트를 만나보세요.</p>
@@ -887,6 +772,28 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 
       <div class="grid" id="workGrid"></div>
       <noscript><p class="small" style="margin-top:20px">포트폴리오 목록은 JavaScript가 필요합니다. <a href="https://www.youtube.com/@Korea_RoadFilm" style="color:var(--accent)">유튜브 채널</a>에서도 작품을 보실 수 있습니다.</p></noscript>
+    </div>
+  </section>
+
+  <!-- WEDDING TEASER -->
+  <section class="sec wedding" id="wedding">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <span class="sec__num">05</span><span class="sec__name">Wedding Film</span><span class="sec__rule"></span>
+      </div>
+      <div class="wedding__grid">
+        <div class="wedding__body reveal">
+          <h2 class="h2">한 번뿐인 순간,<br>오래도록 간직할 이야기<span class="pt">.</span></h2>
+          <p class="lead wedding__lead">두 사람의 표정과 목소리, 그날의 분위기와 소중한 순간들을 담습니다. 시간이 지나도 그날의 감정을 다시 느낄 수 있도록 로드필름만의 시선으로 기록합니다.</p>
+          <div class="wedding__cta">
+            <a class="btn btn--ink" href="wedding/">웨딩 필름 더 알아보기 <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="wedding__media reveal">
+          <img src="assets/wedding-hl.jpg" alt="로드필름 웨딩 필름 — 베일을 쓴 신부와 어머니가 마주 보는 순간" loading="lazy" width="1280" height="720">
+          <figcaption class="wedding__cap"><span>Ulsan · Busan · Gyeongju</span><i aria-hidden="true"></i><span>2인 2캠 · 전 상품 더블 앵글</span></figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -1023,8 +930,8 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <ul>
             <li><a href="#about">회사 소개</a></li>
             <li><a href="#process">프로세스</a></li>
+            <li><a href="#work">포트폴리오</a></li>
             <li><a href="#wedding">웨딩 필름</a></li>
-            <li><a href="#portfolio">포트폴리오</a></li>
             <li><a href="#contact">문의하기</a></li>
           </ul>
         </div>
@@ -1253,7 +1160,6 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   function openWork(i) {
     var w = WORK[i];
     if (!w) return;
-    workModal.classList.remove("is-sample");
     cur = i;
     wmCat.textContent = w.cl;
     wmTitle.textContent = w.t;
@@ -1280,40 +1186,6 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
     b.addEventListener("click", function () {
       filmVideo.innerHTML = '<iframe src="https://player.vimeo.com/video/1172527735?autoplay=1&title=0&byline=0&portrait=0" title="ROADFILM 2025 SHOWREEL" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
       openModal(filmModal);
-    });
-  });
-
-  /* ---------- wedding section ---------- */
-  $$("[data-wedding-inq]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var sel = $("#f-type");
-      if (sel) {
-        for (var i = 0; i < sel.options.length; i++) {
-          if (sel.options[i].textContent.indexOf("웨딩") > -1) { sel.selectedIndex = i; break; }
-        }
-      }
-      var target = $("#contact");
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-      if (sel) setTimeout(function () { try { sel.focus({ preventScroll: true }); } catch (e) {} }, 700);
-      toast("문의 유형을 '웨딩 필름'으로 선택했습니다");
-    });
-  });
-  $$("[data-wedding-video]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var yt = b.getAttribute("data-wedding-video");
-      if (!yt) return;
-      var t = b.getAttribute("data-wedding-title") || "웨딩 샘플";
-      wmCat.textContent = b.getAttribute("data-wedding-cat") || "Wedding Film";
-      wmTitle.textContent = t;
-      wmDesc.textContent = b.getAttribute("data-wedding-desc") || "";
-      wmCount.textContent = "";
-      wmLink.href = "https://www.youtube.com/watch?v=" + yt;
-      wmVideo.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt +
-        '?autoplay=1&rel=0&modestbranding=1" title="' + esc(t) +
-        '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
-      cur = -1;
-      workModal.classList.add("is-sample");
-      if (workModal.hidden) openModal(workModal);
     });
   });
 
