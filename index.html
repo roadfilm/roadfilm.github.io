@@ -307,6 +307,15 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .wedding__duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,16px)}
 .wedding__duo figure{margin:0;background:var(--bg);border:1px solid var(--line);padding:7px}
 .wedding__duo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.wedding__play{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;overflow:hidden;line-height:0}
+.wedding__play img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:opacity .3s ease,transform .6s ease}
+.wedding__play:hover img{opacity:.88;transform:scale(1.02)}
+.wedding__play:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wedding__badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;padding-left:3px;background:rgba(20,18,16,.55);border:1px solid rgba(255,255,255,.55);color:#fff;font-size:11px;line-height:1;transition:background .3s ease,border-color .3s ease}
+.wedding__play:hover .wedding__badge{background:var(--accent);border-color:var(--accent)}
+.wedding__label{position:absolute;left:9px;bottom:9px;font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(20,18,16,.62);padding:4px 7px;line-height:1}
+.wedding__duo .wedding__badge{width:34px;height:34px;font-size:9px;padding-left:2px}
+.modal.is-sample .modal__navs{display:none}
 
 /* portfolio */
 .work{background:var(--bg)}
@@ -825,19 +834,34 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 
           <div class="wedding__cta">
             <button class="btn btn--ink" type="button" data-wedding-inq>웨딩 촬영 문의하기 <span class="arr" aria-hidden="true">↗</span></button>
-            <button class="btn btn--line" type="button" data-wedding-sample>식전영상 샘플 보기</button>
+            <button class="btn btn--line" type="button" data-wedding-video="rzvnyRiEoEM" data-wedding-cat="Wedding Film · Highlight" data-wedding-title="본식 하이라이트 샘플" data-wedding-desc="예식의 시작부터 마지막 인사까지, 감정이 살아 있는 장면을 골라 엮은 본식 하이라이트 필름입니다.">본식 하이라이트 보기</button>
           </div>
           <p class="wedding__note">비디오물제작업 신고 제2026-000004호 · 현금영수증·세금계산서 발행 · 모든 일정 2인 2캠</p>
         </div>
 
         <div class="wedding__gallery reveal">
           <figure class="wedding__main">
-            <img src="assets/work-05.jpg" alt="로드필름 웨딩 필름 — 하이라이트 필름 타이틀 장면" loading="lazy" width="1280" height="720">
-            <figcaption><span>PRE-WEDDING · 2026</span><b>FIREWORKS AND BALLOONS · 식전영상 샘플</b></figcaption>
+            <button class="wedding__play" type="button" data-wedding-video="rzvnyRiEoEM" data-wedding-cat="Wedding Film · Highlight" data-wedding-title="본식 하이라이트 샘플" data-wedding-desc="예식의 시작부터 마지막 인사까지, 감정이 살아 있는 장면을 골라 엮은 본식 하이라이트 필름입니다." aria-label="본식 하이라이트 샘플 영상 재생">
+              <img src="assets/wedding-hl.jpg" alt="로드필름 본식 하이라이트 샘플 — 신부와 어머니의 순간" loading="lazy" width="1280" height="720">
+              <span class="wedding__badge" aria-hidden="true">▶</span>
+            </button>
+            <figcaption><span>WEDDING HIGHLIGHT · 2026</span><b>본식 하이라이트 샘플</b></figcaption>
           </figure>
           <div class="wedding__duo">
-            <figure><img src="assets/wedding-01.jpg" alt="본식 전 메이크업 룸의 신부" loading="lazy" width="480" height="270"></figure>
-            <figure><img src="assets/wedding-02.jpg" alt="본식장에서 웃고 있는 신부와 신랑" loading="lazy" width="480" height="270"></figure>
+            <figure>
+              <button class="wedding__play" type="button" data-wedding-video="3waSevHvQAQ" data-wedding-cat="Pre-Wedding · Screen &amp; SNS" data-wedding-title="프리웨딩 · 식전영상 샘플" data-wedding-desc="웨딩 스튜디오 촬영과 함께 담은 식전영상입니다. 예식 당일 홀 스크린은 물론 인스타그램·모바일 청첩장에도 활용하실 수 있습니다." aria-label="프리웨딩 식전영상 샘플 영상 재생">
+                <img src="assets/wedding-pre.jpg" alt="로드필름 프리웨딩 · 식전영상 샘플 — 스튜디오 촬영 중인 신부" loading="lazy" width="480" height="270">
+                <span class="wedding__badge" aria-hidden="true">▶</span>
+                <span class="wedding__label">프리웨딩 · 식전영상</span>
+              </button>
+            </figure>
+            <figure>
+              <button class="wedding__play" type="button" data-wedding-video="JZZpdMVN5lo" data-wedding-cat="Wedding Film · Ceremony" data-wedding-title="본식 샘플" data-wedding-desc="예식 전 과정을 다큐멘터리로 기록한 본식 필름입니다. 시그니처 컬러 그레이딩으로 마무리합니다." aria-label="본식 샘플 영상 재생">
+                <img src="assets/wedding-ceremony.jpg" alt="로드필름 본식 샘플 — 예식 중 축가 장면" loading="lazy" width="480" height="270">
+                <span class="wedding__badge" aria-hidden="true">▶</span>
+                <span class="wedding__label">본식 · 축가</span>
+              </button>
+            </figure>
           </div>
         </div>
       </div>
@@ -1223,6 +1247,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   function openWork(i) {
     var w = WORK[i];
     if (!w) return;
+    workModal.classList.remove("is-sample");
     cur = i;
     wmCat.textContent = w.cl;
     wmTitle.textContent = w.t;
@@ -1267,12 +1292,22 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
       toast("문의 유형을 '웨딩 필름'으로 선택했습니다");
     });
   });
-  $$("[data-wedding-sample]").forEach(function (b) {
+  $$("[data-wedding-video]").forEach(function (b) {
     b.addEventListener("click", function () {
-      for (var i = 0; i < WORK.length; i++) {
-        if (WORK[i].yt === "OslDGYh1sO8") { openWork(i); return; }
-      }
-      window.open("https://www.youtube.com/watch?v=OslDGYh1sO8", "_blank", "noopener");
+      var yt = b.getAttribute("data-wedding-video");
+      if (!yt) return;
+      var t = b.getAttribute("data-wedding-title") || "웨딩 샘플";
+      wmCat.textContent = b.getAttribute("data-wedding-cat") || "Wedding Film";
+      wmTitle.textContent = t;
+      wmDesc.textContent = b.getAttribute("data-wedding-desc") || "";
+      wmCount.textContent = "";
+      wmLink.href = "https://www.youtube.com/watch?v=" + yt;
+      wmVideo.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt +
+        '?autoplay=1&rel=0&modestbranding=1" title="' + esc(t) +
+        '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
+      cur = -1;
+      workModal.classList.add("is-sample");
+      if (workModal.hidden) openModal(workModal);
     });
   });
 
