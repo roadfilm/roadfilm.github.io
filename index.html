@@ -576,9 +576,9 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
         <div class="hero__cta">
           <a class="btn btn--ink" href="#contact">영상 제작 문의 <span class="arr" aria-hidden="true">↗</span></a>
           <a class="btn btn--line" href="#portfolio">포트폴리오 보기</a>
-          <button class="filmbtn" type="button" data-film aria-label="브랜드 필름을 소리와 함께 재생 (1분 42초)">
+          <button class="filmbtn" type="button" data-film aria-label="2025 SHOWREEL 재생 (소리 켜기, 1분 42초)">
             <span class="filmbtn__ic" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span>
-            <span class="filmbtn__txt"><b>브랜드 필름 재생</b><i>SHOWREEL · 1:42</i></span>
+            <span class="filmbtn__txt"><b>2025 SHOWREEL 재생</b><i>PLAY · 1:42</i></span>
           </button>
         </div>
       </div>
@@ -586,11 +586,11 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
       <figure class="frame reveal">
         <div class="frame__media">
           <img class="frame__poster" src="assets/hero.jpg" alt="촬영 현장의 시네마 카메라" width="1920" height="1080" fetchpriority="high">
-          <iframe class="frame__video" src="https://player.vimeo.com/video/1172527735?background=1&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&dnt=1" title="로드필름 2026 쇼릴 배경 영상" allow="autoplay; fullscreen; picture-in-picture" onload="this.classList.add('is-ready')"></iframe>
-          <span class="frame__badge"><i aria-hidden="true"></i>Now Playing — 2026 Showreel</span>
+          <iframe class="frame__video" src="https://player.vimeo.com/video/1172527735?background=1&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&dnt=1" title="ROADFILM 2025 SHOWREEL 배경 영상" allow="autoplay; fullscreen; picture-in-picture" onload="this.classList.add('is-ready')"></iframe>
+          <span class="frame__badge"><i aria-hidden="true"></i>NOW PLAYING — 2025 SHOWREEL</span>
         </div>
         <figcaption class="frame__cap">
-          <span class="frame__title">로드필름 브랜드 필름</span>
+          <span class="frame__title">ROADFILM 2025 SHOWREEL</span>
           <span class="frame__meta">1:42 · Vimeo</span>
           <button class="frame__btn" type="button" data-film>소리 켜고 보기 ↗</button>
         </figcaption>
@@ -1061,12 +1061,12 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 <!-- film modal -->
 <div class="modal modal--film" id="filmModal" hidden>
   <div class="modal__scrim" data-close></div>
-  <div class="modal__box" role="dialog" aria-modal="true" aria-label="브랜드 필름">
+  <div class="modal__box" role="dialog" aria-modal="true" aria-label="ROADFILM 2025 SHOWREEL">
     <button class="modal__close" type="button" data-close aria-label="닫기">✕</button>
     <div class="modal__video" id="filmVideo"></div>
     <div class="modal__meta">
-      <p class="modal__cat">Brand Film · 2026</p>
-      <h3>로드필름 브랜드 필름</h3>
+      <p class="modal__cat">SHOWREEL · 2025</p>
+      <h3>ROADFILM 2025 SHOWREEL</h3>
       <p class="desc">로드필름이 담아온 장면들. 1분 42초.</p>
     </div>
   </div>
@@ -1274,7 +1274,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 
   $$("[data-film]").forEach(function (b) {
     b.addEventListener("click", function () {
-      filmVideo.innerHTML = '<iframe src="https://player.vimeo.com/video/1172527735?autoplay=1&title=0&byline=0&portrait=0" title="로드필름 브랜드 필름" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+      filmVideo.innerHTML = '<iframe src="https://player.vimeo.com/video/1172527735?autoplay=1&title=0&byline=0&portrait=0" title="ROADFILM 2025 SHOWREEL" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
       openModal(filmModal);
     });
   });
