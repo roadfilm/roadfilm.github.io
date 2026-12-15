@@ -423,8 +423,10 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .modal__navs button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:.25s}
 .modal__navs button:hover{border-color:var(--ink);color:var(--accent)}
 .modal__count{font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.1em}
+.modal__links{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
 .modal__link{font-size:12px;color:var(--charcoal);border-bottom:1px solid var(--line-2);padding-bottom:2px;transition:.25s}
 .modal__link:hover{color:var(--accent);border-color:var(--accent)}
+.modal__link[hidden]{display:none}
 .modal--film .modal__box{width:min(1180px,100%)}
 
 /* to top + toast */
@@ -1000,7 +1002,10 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
           <span class="modal__count" id="wmCount"></span>
           <button type="button" id="wmNext" aria-label="다음 작품">→</button>
         </div>
-        <a class="modal__link" id="wmLink" href="#" target="_blank" rel="noopener">YouTube에서 보기 ↗</a>
+        <div class="modal__links">
+          <a class="modal__link" id="wmPl" href="#" target="_blank" rel="noopener" hidden>&lt;런투U&gt; 재생목록 보기 ↗</a>
+          <a class="modal__link" id="wmLink" href="#" target="_blank" rel="noopener">YouTube에서 보기 ↗</a>
+        </div>
       </div>
     </div>
   </div>
@@ -1019,6 +1024,10 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
     { t: "2026 마두희축제 원도심+강변 하이라이트", c: "event", cl: "행사 스케치", d: "2026 마두희축제 — 원도심·강변 하이라이트", yt: "vhvpsfd44TM", img: "assets/archive-01.jpg" },
     { t: "2026 마두희축제 치맥페스티벌 + EDM 하이라이트", c: "event", cl: "행사 스케치", d: "2026 마두희축제 — 치맥페스티벌·EDM 하이라이트", yt: "mO9-XZCClOk", img: "assets/archive-02.jpg" },
     { t: "줄로 잇는 공동체, 울산큰줄당기기 마두희", c: "event", cl: "행사 스케치", d: "2026 민속무형문화유산 지원사업 — 시민과 함께하는 울산큰줄당기기 마두희", yt: "GdGn9eZIKpQ", img: "assets/archive-03.jpg" },
+    { t: "울산시청TV <런투U> — 냉면 vs 냉면", c: "content", cl: "콘텐츠 제작", d: "로드필름 팀 제작 참여 · 울산시청TV <런투U> 시리즈 (울산 로컬 맛집 비교 예능)", yt: "sIgUS0VqIUc", pl: "PL6FfUsE2tS4VXFEOMIiEuOl1XRfeob0am", img: "assets/work-19.jpg" },
+    { t: "울산시청TV <런투U> — 울산잡고 리부트 | 젊은 대표", c: "content", cl: "콘텐츠 제작", d: "로드필름 팀 제작 참여 · 울산시청TV <런투U> 시리즈 (지역 청년 대표 인터뷰)", yt: "CoYaRRnYg8I", pl: "PL6FfUsE2tS4VXFEOMIiEuOl1XRfeob0am", img: "assets/work-20.jpg" },
+    { t: "울산시청TV <런투U> — 진하해수욕장 버스킹", c: "content", cl: "콘텐츠 제작", d: "로드필름 팀 제작 참여 · 울산시청TV <런투U> 시리즈 (언더독 사운드 야외 라이브)", yt: "Tdaq57WujZY", pl: "PL6FfUsE2tS4VXFEOMIiEuOl1XRfeob0am", img: "assets/work-21.jpg" },
+    { t: "울산시청TV <런투U> — 싱나예의 런투유 몰아보기", c: "content", cl: "콘텐츠 제작", d: "로드필름 팀 제작 참여 · 울산시청TV <런투U> 시리즈 하이라이트 모음", yt: "C1MeHyGmNOY", pl: "PL6FfUsE2tS4VXFEOMIiEuOl1XRfeob0am", img: "assets/work-22.jpg" },
     { t: "압구정탑라인의원", c: "ad", cl: "광고·브랜드", d: "성형외과 광고 제작 영상", yt: "LkP43bzR0YE", img: "assets/work-01.jpg" },
     { t: "창작오페라 3과 1/2", c: "stage", cl: "공연", d: "공연 하이라이트 영상", yt: "4eg-BALwSr0", img: "assets/work-02.jpg" },
     { t: "태화강 행사", c: "event", cl: "행사 스케치", d: "울산문화관광재단 태화강 행사 스케치", yt: "8FTaj2TS5rc", img: "assets/work-03.jpg" },
@@ -1140,7 +1149,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 
   /* ---------- modals ---------- */
   var workModal = $("#workModal"), wmVideo = $("#wmVideo"), wmCat = $("#wmCat"),
-      wmTitle = $("#wmTitle"), wmDesc = $("#wmDesc"), wmCount = $("#wmCount"), wmLink = $("#wmLink");
+      wmTitle = $("#wmTitle"), wmDesc = $("#wmDesc"), wmCount = $("#wmCount"), wmLink = $("#wmLink"), wmPl = $("#wmPl");
   var filmModal = $("#filmModal"), filmVideo = $("#filmVideo");
   var lastFocus = null, cur = -1;
 
@@ -1167,6 +1176,15 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
     wmDesc.textContent = w.d;
     wmCount.textContent = (i + 1) + " / " + WORK.length;
     wmLink.href = "https://www.youtube.com/watch?v=" + w.yt;
+    if (wmPl) {
+      if (w.pl) {
+        wmPl.hidden = false;
+        wmPl.href = "https://www.youtube.com/playlist?list=" + w.pl;
+      } else {
+        wmPl.hidden = true;
+        wmPl.removeAttribute("href");
+      }
+    }
     wmVideo.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + w.yt +
       '?autoplay=1&rel=0&modestbranding=1" title="' + esc(w.t) +
       '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
