@@ -203,6 +203,39 @@ summary::-webkit-details-marker{display:none}
 .strength h3{font-size:clamp(17px,1.8vw,21px);font-weight:700;letter-spacing:-.03em;line-height:1.45;color:var(--ink)}
 .strength p{font-size:13.5px;line-height:1.85;color:var(--charcoal)}
 
+/* 01-b why 2-cam */
+.why{margin-top:clamp(40px,5.4vw,70px);padding-top:clamp(30px,3.6vw,48px);border-top:1px solid var(--line)}
+.why__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(22px,4vw,54px);align-items:end;margin-bottom:clamp(24px,3vw,36px)}
+.why__eyebrow{display:flex;align-items:center;gap:11px;margin-bottom:13px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.why__eyebrow i{display:block;width:24px;height:1px;background:var(--accent)}
+.why__title{font-size:clamp(22px,2.9vw,36px);line-height:1.22;letter-spacing:-.04em;font-weight:800;color:var(--ink)}
+.why__title .pt{color:var(--accent)}
+.why__lead{font-size:clamp(13.5px,1.2vw,15px);line-height:1.9;color:var(--charcoal)}
+.why__lead b{color:var(--ink);font-weight:600}
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,18px);align-items:stretch}
+.why-card{background:var(--paper-2);border:1px solid var(--line);padding:clamp(18px,2vw,26px);display:flex;flex-direction:column;gap:8px}
+.why-card__k{font-family:var(--mono);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.why-card h4{font-size:clamp(16px,1.6vw,19px);font-weight:700;letter-spacing:-.03em;line-height:1.4;color:var(--ink)}
+.why-card__sub{font-size:12px;letter-spacing:-.01em;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.why-card__d{flex:1;font-size:13px;line-height:1.85;color:var(--charcoal)}
+.why-card__list{border-top:1px solid var(--line);padding-top:4px}
+.why-card__list li{position:relative;padding:7px 0 7px 14px;font-size:12.6px;line-height:1.65;color:var(--ink-soft)}
+.why-card__list li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:1px;background:var(--muted-2)}
+.why-card--main{background:var(--paper-warm);border-color:rgba(217,83,30,.3);box-shadow:0 30px 50px -44px rgba(217,83,30,.55)}
+.why-card--main .why-card__k{color:var(--accent)}
+.why-card--main .why-card__list li{color:var(--ink);font-weight:500}
+.why-card--main .why-card__list li::before{top:14px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.why-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,2.8vw,38px);margin-top:clamp(28px,3.6vw,46px);padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line)}
+.why-pillar{display:flex;flex-direction:column;gap:11px}
+.why-pillar__top{display:flex;align-items:center;gap:11px}
+.why-pillar__n{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);font-variant-numeric:tabular-nums}
+.why-pillar__line{flex:1;height:1px;background:var(--line)}
+.why-pillar h4{font-size:clamp(15px,1.5vw,18px);font-weight:700;letter-spacing:-.03em;line-height:1.5;color:var(--ink)}
+.why-pillar p{font-size:13px;line-height:1.85;color:var(--charcoal)}
+.why-note{margin-top:clamp(24px,3vw,34px);padding:16px 18px;background:var(--accent-soft);border-left:2px solid var(--accent);
+  font-size:12.5px;line-height:1.85;color:var(--ink-soft)}
+.why-note b{color:var(--accent-deep);font-weight:600}
+
 /* 02 portfolio */
 .work{background:var(--bg)}
 .samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
@@ -380,6 +413,7 @@ summary::-webkit-details-marker{display:none}
   .pkg-grid{grid-template-columns:1fr 1fr}
   .samples{grid-template-columns:1fr 1fr}
   .ftr__top{grid-template-columns:1fr}
+  .why__head{grid-template-columns:1fr;align-items:start}
   .nav{display:none}
   .burger{display:grid}
 }
@@ -387,6 +421,9 @@ summary::-webkit-details-marker{display:none}
   .hdr__in{height:76px}
   .hero{padding-top:76px}
   .film .strengths{grid-template-columns:1fr}
+  .why-grid,.why-pillars{grid-template-columns:1fr}
+  .why-grid{gap:12px}
+  .why-pillars{gap:22px}
   .brand__txt i{letter-spacing:.24em}
 }
 @media (max-width:620px){
@@ -527,6 +564,75 @@ summary::-webkit-details-marker{display:none}
           <h3>식전영상 · 스튜디오 촬영 동행</h3>
           <p>웨딩 스튜디오 촬영 날 함께 동행해 두 사람의 자연스러운 움직임을 담습니다. 예식 당일 홀 스크린 상영은 물론, 인스타그램·모바일 청첩장으로 결혼 소식을 알리는 데에도 활용하실 수 있습니다.</p>
         </article>
+      </div>
+
+      <!-- WHY 2인 2캠 -->
+      <div class="why reveal" id="why-2cam">
+        <div class="why__head">
+          <div>
+            <p class="why__eyebrow"><i aria-hidden="true"></i>Why 2인 2캠 · Double Main</p>
+            <h3 class="why__title">왜 로드필름은<br>전 상품 <span class="pt">2인 2캠</span>일까요<span class="pt">.</span></h3>
+          </div>
+          <p class="why__lead">예식은 다시 찍을 수 없습니다. <b>1인 1캠도, 1인 2캠도 메인 카메라 한 대에 문제가 생기면 예식의 핵심 앵글이 비는 것은 마찬가지입니다.</b> 그래서 로드필름은 카메라를 든 감독이 두 명입니다. 한 대에 문제가 생겨도 다른 한 대가 살아 있는 시선으로 그 순간을 지켜냅니다.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-card__k">Type A</span>
+            <h4>1인 1캠</h4>
+            <p class="why-card__sub">혼자 · 카메라 1대</p>
+            <p class="why-card__d">한 사람이 카메라 한 대로 촬영합니다. 한 번에 한 시선만 담기며, 장비나 현장 변수에 대처할 여지가 없습니다.</p>
+            <ul class="why-card__list">
+              <li>한 번에 한 시선만 담김</li>
+              <li>장비·현장 변수에 대처할 여지 없음</li>
+              <li>카메라에 문제가 생기면 그대로 멈춤</li>
+            </ul>
+          </article>
+
+          <article class="why-card">
+            <span class="why-card__k">Type B</span>
+            <h4>1인 2캠</h4>
+            <p class="why-card__sub">메인 1인 · 삼각대 서브 1대</p>
+            <p class="why-card__d">메인 1인이 움직이고 서브 1대는 삼각대에 고정됩니다. 서브캠은 구도가 멈춰 있어 감정의 흐름을 따라가기 어렵고, 메인캠에 문제가 생기면 결국 예식의 핵심 앵글이 그대로 비게 됩니다.</p>
+            <ul class="why-card__list">
+              <li>메인 1인만 움직이고 서브는 고정</li>
+              <li>멈춘 구도는 감정의 흐름을 놓침</li>
+              <li>메인캠에 문제가 생기면 핵심 앵글이 그대로 빔</li>
+            </ul>
+          </article>
+
+          <article class="why-card why-card--main">
+            <span class="why-card__k">Roadfilm · 전 상품 기본</span>
+            <h4>2인 2캠 · 더블 메인</h4>
+            <p class="why-card__sub">감독 2인 · 카메라 2대</p>
+            <p class="why-card__d">두 명의 감독이 각자 카메라를 들고 함께 움직이며 촬영합니다. 한 대에 돌발 변수가 생겨도 다른 한 분의 살아 있는 시선과 무빙이 그 순간을 그대로 지켜냅니다.</p>
+            <ul class="why-card__list">
+              <li>감독 2인이 각자 카메라로 무빙</li>
+              <li>한 대에 변수가 생겨도 다른 한 대가 지킴</li>
+              <li>두 시선이 교차하는 영화 같은 편집</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="why-pillars">
+          <article class="why-pillar">
+            <div class="why-pillar__top"><span class="why-pillar__n">01</span><span class="why-pillar__line"></span></div>
+            <h4>돌발 변수에도 멈추지 않는<br>더블 메인 백업</h4>
+            <p>예식은 다시 찍을 수 없습니다. 장비 이상이나 예기치 못한 순간에도 두 명의 감독이 각자 살아 있는 앵글을 유지합니다. 한 대가 멈춰도 다른 한 대는 계속 움직이며 그날의 흐름을 놓치지 않습니다.</p>
+          </article>
+          <article class="why-pillar">
+            <div class="why-pillar__top"><span class="why-pillar__n">02</span><span class="why-pillar__line"></span></div>
+            <h4>고정 삼각대가 담지 못하는<br>감정의 교차</h4>
+            <p>한 분이 신랑·신부의 떨리는 표정과 손끝에 집중할 때, 다른 한 분은 부모님의 눈시울과 하객의 미소, 공간의 공기를 동시에 담습니다. 두 시선이 교차하며 영화 같은 편집이 완성됩니다.</p>
+          </article>
+          <article class="why-pillar">
+            <div class="why-pillar__top"><span class="why-pillar__n">03</span><span class="why-pillar__line"></span></div>
+            <h4>호흡을 맞춰온<br>2인 전담 팀</h4>
+            <p>현장에서 처음 만나는 외주 세컨 작가가 아니라, 평소 호흡을 맞춰온 팀이 함께 움직입니다. 색감과 시선, 무빙이 하나의 필름처럼 어우러집니다.</p>
+          </article>
+        </div>
+
+        <p class="why-note"><b>카메라마다 감독이 한 명씩.</b> 그게 로드필름이 전 상품을 2인 2캠으로 촬영하는 이유입니다. 예식 날짜와 예식장만 알려주시면, 예약 가능 여부와 구성을 바로 안내해 드립니다.</p>
       </div>
     </div>
   </section>
@@ -716,7 +822,7 @@ summary::-webkit-details-marker{display:none}
             <span class="faq__q"><span class="faq__n">Q2</span><span>2인 2캠으로 촬영하는 이유가 있나요?</span></span>
             <span class="faq__ic" aria-hidden="true">+</span>
           </summary>
-          <div class="faq__a">한 사람이 한 대로만 촬영하면 <b>신랑·신부의 표정과 하객의 반응 중 하나는 놓치게 됩니다.</b> 로드필름은 전 상품을 2인 2캠으로 진행해 두 시선을 동시에 담고, 촬영 중 한 대에 문제가 생겨도 그 순간이 다른 한 대에 남도록 촬영합니다.</div>
+          <div class="faq__a">한 사람이 카메라 한 대로만 촬영하면 <b>신랑·신부의 표정과 하객의 반응 중 하나는 놓치게 됩니다.</b> 1인 2캠도 서브캠이 삼각대에 고정되어 있어, 메인캠에 문제가 생기면 예식의 핵심 앵글이 그대로 비는 것은 마찬가지입니다. 로드필름은 전 상품을 2인 2캠으로 진행해 두 명의 감독이 각자 살아 있는 시선을 지키고, <b>한 대에 문제가 생겨도 그 순간이 다른 한 대에 남도록 촬영합니다.</b> 자세한 차이는 위의 ‘Why 2인 2캠’에서 확인하실 수 있습니다.</div>
         </details>
 
         <details class="faq-item reveal">
